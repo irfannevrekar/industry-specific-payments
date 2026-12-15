@@ -8,10 +8,6 @@
 .faq-chevron {
   transition: transform 0.3s ease;
 }
-/* footer has three columns (logo, certifications, contact) on large screens */
-@media (min-width: 1024px) {
-  .footer-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-}
 @media (prefers-reduced-motion: reduce) {
   [data-reveal], .faq-answer, .faq-chevron { transition: none; }
 }
