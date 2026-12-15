@@ -1,0 +1,31 @@
+{
+  "_readme": "Prices for the industry payment pages. Amounts are in `currency`, before VAT. After editing, run: python tools/build_payment_pages.py",
+
+  "placeholderPrices": true,
+  "currency": "AED",
+  "vatPercent": 5,
+  "annualDiscountPercent": 15,
+  "bundleDiscountPercent": 10,
+
+  "defaults": {
+    "solutions": {
+      "calling-agent": { "setup": 4500, "monthly": 2500 },
+      "lead-generation": { "setup": 3000, "monthly": 3500 },
+      "omnichannel": { "setup": 3500, "monthly": 1800 }
+    },
+    "addonMonthly": 600
+  },
+
+  "_industriesHelp": "Optional per-industry overrides, keyed by industry slug. Solutions are keyed by their number on the industry page (\"1\", \"2\", \"3\"), add-ons by their position (\"1\"-\"4\"). Example: \"real-estate\": { \"solutions\": { \"1\": { \"setup\": 5000, \"monthly\": 2800 } }, \"addons\": { \"4\": 900 } }",
+  "industries": {},
+
+  "checkout": {
+    "_help": "mode \"demo\": the card form is validated in the browser and nothing is charged, stored or sent. mode \"endpoint\": the order (no card data) is POSTed as JSON to `endpoint`, which must reply with {\"url\": \"<hosted checkout page>\"} (for example a Stripe Checkout Session); the buyer is redirected there to pay.",
+    "mode": "demo",
+    "endpoint": "",
+    "bankTransfer": {
+      "enabled": true,
+      "note": "We'll email a VAT invoice with bank details within one business day. Work starts once payment is received."
+    }
+  }
+}

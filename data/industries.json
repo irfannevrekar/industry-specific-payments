@@ -1,0 +1,3212 @@
+{
+ "source": "https://www.eurodigi.ai/services/industry-specific",
+ "industries": [
+  {
+   "slug": "real-estate",
+   "source": "https://www.eurodigi.ai/services/industry-specific/real-estate",
+   "pageTitle": "AI Automation for Real Estate UAE | AI Solutions for Real Estate Agencies UAE",
+   "metaDescription": "Transform your real estate business with AI automation in UAE. Explore AI automation solutions for real estate agencies, AI property management automation, and intelligent AI solutions to streamline operations and boost efficiency.",
+   "eyebrow": "AI for real estate",
+   "headline": "Every property lead called back in under a minute",
+   "description": "AI voice and chat agents that call, qualify, and book site visits around the clock, so your sales team only talks to serious buyers.",
+   "highlights": [
+    "Answers 24/7",
+    "Human handoff",
+    "Synced to your CRM"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Most property leads go cold before anyone calls",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Portal and ad leads arrive at all hours, and your team calls back the next day."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Agents spend the day dialling people who were only browsing."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "Follow-ups stop after the second attempt, and serious buyers slip away."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "real-estate-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Outbound calling agent with follow-up",
+     "tagline": "Every enquiry called within a minute",
+     "description": "A voice agent that calls each new lead, has a natural two-way conversation about the property, and books the site visit on your team's calendar.",
+     "features": [
+      "Calls new leads from portals, ads and your website within 60 seconds",
+      "Asks budget, location, configuration and purchase timeline",
+      "Answers questions on price, possession date, amenities and loan options",
+      "Books, reschedules and reminds for site visits",
+      "Retries unanswered calls and follows up on WhatsApp, SMS and email",
+      "Transfers hot buyers live to your sales manager"
+     ],
+     "deliverables": [
+      "Custom script per project",
+      "Call recordings and transcripts",
+      "Lead score in your CRM"
+     ],
+     "flow": [
+      "Lead comes in",
+      "AI calls in 60 sec",
+      "Buyer qualified",
+      "Site visit booked"
+     ]
+    },
+    {
+     "id": "real-estate-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Lead generation package",
+     "tagline": "A steady flow of buyers, not just phone numbers",
+     "description": "We run the campaigns and pages that bring enquiries in, and pass each one straight to the AI agent for qualification.",
+     "features": [
+      "Meta and Google ad campaigns for each project",
+      "Landing page with project details and an enquiry form",
+      "Instant handoff of every lead to the calling agent",
+      "Duplicate and junk leads filtered out",
+      "Weekly report on spend, leads, qualified leads and visits booked"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Project landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Buyer enquires",
+      "AI qualifies",
+      "Qualified lead to sales"
+     ]
+    },
+    {
+     "id": "real-estate-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel buyers use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared memory of each buyer.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares brochures, floor plans, price sheets and location pins",
+      "Captures name, number, budget and preference in the chat",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Buyer messages",
+      "Assistant answers",
+      "Details captured",
+      "Site visit booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Leads called back in hours or the next day",
+     "after": "Every lead called within a minute"
+    },
+    {
+     "before": "Agents dial every lead by hand",
+     "after": "Agents speak only to qualified buyers"
+    },
+    {
+     "before": "Follow-up depends on who remembers",
+     "after": "Every lead followed up until they answer or opt out"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "real-estate-addon-1",
+     "name": "Site-visit reminders",
+     "description": "Confirms, reminds and reschedules to cut no-shows."
+    },
+    {
+     "id": "real-estate-addon-2",
+     "name": "Old-lead reactivation",
+     "description": "Calls past enquiries when a new project launches."
+    },
+    {
+     "id": "real-estate-addon-3",
+     "name": "Post-visit feedback",
+     "description": "Asks what the buyer thought and logs objections."
+    },
+    {
+     "id": "real-estate-addon-4",
+     "name": "Rent and maintenance reminders",
+     "description": "Payment and service reminders for property management portfolios."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will buyers know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does it work with our CRM?",
+     "a": "Yes. We connect to your CRM, calendar and phone system through integrations, APIs or webhooks. If you don't have a CRM, we can set you up on ED-CRM."
+    },
+    {
+     "q": "Which languages does it speak?",
+     "a": "We set the language, accent and voice for each project. English and Hindi are common, and we confirm other languages, such as Arabic, during discovery."
+    }
+   ],
+   "ctaHeading": "Stop losing buyers to slow callbacks",
+   "ctaText": "Book a demo and hear the agent handle a live property enquiry.",
+   "name": "Real Estate",
+   "image": "/assets/images/real-estate.avif",
+   "catalogueBlurb": "To know about real estate click on learn more."
+  },
+  {
+   "slug": "healthcare",
+   "source": "https://www.eurodigi.ai/services/industry-specific/healthcare",
+   "pageTitle": "AI Automation for Healthcare UAE | AI Patient Appointment Booking, AI Solutions for Healthcare UAE",
+   "metaDescription": "Transform healthcare services with AI automation in UAE. Explore AI automation solutions for healthcare providers, intelligent AI solutions for healthcare, and AI patient appointment booking systems to streamline operations and enhance patient experiences.",
+   "eyebrow": "AI for healthcare",
+   "headline": "Every patient call answered, every appointment confirmed",
+   "description": "AI voice and chat agents that answer enquiries, book appointments, and send reminders around the clock, so your front desk can focus on the patients in front of them.",
+   "highlights": [
+    "Answers 24/7",
+    "Hands over to staff",
+    "Synced to your calendar"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Missed calls are missed patients",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Patients call before work, at lunch and after hours, when the front desk is busiest or closed."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Reception staff spend hours on reminder calls and rescheduling."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "No-shows leave gaps in the schedule that nobody fills in time."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "healthcare-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Appointment calling agent with reminders",
+     "tagline": "Every enquiry answered and booked on the first call",
+     "description": "A voice agent that calls back each new enquiry, answers common questions about your services, and books the appointment in your calendar.",
+     "features": [
+      "Calls back website, ad and missed-call enquiries within 60 seconds",
+      "Asks the reason for the visit, preferred doctor, branch and time",
+      "Answers questions on services, timings, fees and location",
+      "Books, reschedules and cancels appointments",
+      "Sends reminders and follows up on WhatsApp, SMS and email",
+      "Transfers urgent or clinical questions to your staff"
+     ],
+     "deliverables": [
+      "Custom script per department",
+      "Call recordings and transcripts",
+      "Booking notes in your system"
+     ],
+     "flow": [
+      "Patient enquires",
+      "AI calls in 60 sec",
+      "Need understood",
+      "Appointment booked"
+     ]
+    },
+    {
+     "id": "healthcare-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Patient enquiry package",
+     "tagline": "A steady flow of new patients, not just clicks",
+     "description": "We run the campaigns and pages that bring enquiries in for your priority services, and pass each one straight to the AI agent to book.",
+     "features": [
+      "Meta and Google ad campaigns for each service or department",
+      "Landing page with service details and an enquiry form",
+      "Instant handoff of every enquiry to the calling agent",
+      "Duplicate and junk enquiries filtered out",
+      "Weekly report on spend, enquiries and appointments booked"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Service landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Patient enquires",
+      "AI calls back",
+      "Appointment booked"
+     ]
+    },
+    {
+     "id": "healthcare-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel patients use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared record of each conversation.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares doctor profiles, timings, packages and location pins",
+      "Captures name, number, concern and preferred time",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Patient messages",
+      "Assistant answers",
+      "Details captured",
+      "Appointment booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Calls missed at busy hours and after closing",
+     "after": "Every call and enquiry answered at any hour"
+    },
+    {
+     "before": "Front desk makes reminder calls by hand",
+     "after": "Reminders and rescheduling handled automatically"
+    },
+    {
+     "before": "No-shows found out when the patient doesn't arrive",
+     "after": "Patients confirm or reschedule before the day"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "healthcare-addon-1",
+     "name": "Appointment reminders",
+     "description": "Confirms, reminds and reschedules to cut no-shows."
+    },
+    {
+     "id": "healthcare-addon-2",
+     "name": "Recall and check-up calls",
+     "description": "Calls past patients when a follow-up or annual check is due."
+    },
+    {
+     "id": "healthcare-addon-3",
+     "name": "Post-visit feedback",
+     "description": "Asks about the visit and flags complaints to your team."
+    },
+    {
+     "id": "healthcare-addon-4",
+     "name": "Health package invitations",
+     "description": "Tells your patient list about new packages and health camps."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will patients know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does the agent give medical advice?",
+     "a": "No. It handles bookings, timings, fees and general information from your approved script. Clinical questions and emergencies go straight to your staff."
+    },
+    {
+     "q": "Does it work with our booking system?",
+     "a": "Yes. We connect to your appointment system, calendar and CRM through integrations, APIs or webhooks, and confirm the method during discovery."
+    }
+   ],
+   "ctaHeading": "Stop losing patients to missed calls",
+   "ctaText": "Book a demo and hear the agent handle a live appointment enquiry.",
+   "name": "Healthcare",
+   "image": "/assets/images/healthcare.jpg",
+   "catalogueBlurb": "To know more about AI in Healthcare, click on learn more."
+  },
+  {
+   "slug": "consultancy",
+   "source": "https://www.eurodigi.ai/services/industry-specific/consultancy",
+   "pageTitle": "AI Automation Solutions for Consultancy Services UAE | Consultancy AI Agent UAE",
+   "metaDescription": "Transform your consultancy business with AI automation in UAE. Explore AI automation solutions, intelligent AI solutions, and consultancy AI agents to streamline workflows, automate client management, improve productivity, and drive business growth.",
+   "eyebrow": "AI for consultancies",
+   "headline": "Every enquiry turned into a booked consultation",
+   "description": "AI voice and chat agents that respond to enquiries, qualify the client's need, and book discovery calls around the clock, so your consultants spend their time on billable work.",
+   "highlights": [
+    "Answers 24/7",
+    "Human handoff",
+    "Synced to your CRM"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Good prospects lose interest while they wait for a reply",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Enquiries arrive while your consultants are with clients, and replies wait until the evening."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Senior people spend hours on first calls with prospects who are not a fit."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "Proposals go out, and nobody follows up after the first reminder."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "consultancy-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Outbound calling agent with follow-up",
+     "tagline": "Every enquiry called within a minute",
+     "description": "A voice agent that calls each new enquiry, has a natural two-way conversation about the client's situation, and books the discovery call in your consultant's calendar.",
+     "features": [
+      "Calls new enquiries from your website, ads and webinars within 60 seconds",
+      "Asks company size, challenge, budget and timeline",
+      "Answers questions on services, approach and engagement models",
+      "Books, reschedules and reminds for discovery calls",
+      "Retries unanswered calls and follows up on WhatsApp, SMS and email",
+      "Transfers ready clients live to a consultant"
+     ],
+     "deliverables": [
+      "Custom script per service",
+      "Call recordings and transcripts",
+      "Lead score in your CRM"
+     ],
+     "flow": [
+      "Enquiry comes in",
+      "AI calls in 60 sec",
+      "Client qualified",
+      "Discovery call booked"
+     ]
+    },
+    {
+     "id": "consultancy-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Lead generation package",
+     "tagline": "A steady flow of qualified clients, not just form fills",
+     "description": "We run the campaigns and pages that bring enquiries in, and pass each one straight to the AI agent for qualification.",
+     "features": [
+      "Meta and Google ad campaigns for each service",
+      "Landing page with your offer, proof and an enquiry form",
+      "Instant handoff of every lead to the calling agent",
+      "Duplicate and junk leads filtered out",
+      "Weekly report on spend, leads, qualified leads and calls booked"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Service landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Client enquires",
+      "AI qualifies",
+      "Qualified lead to consultant"
+     ]
+    },
+    {
+     "id": "consultancy-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel clients use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared memory of each client.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares service outlines, case studies and brochures",
+      "Captures name, company, need and budget in the chat",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Client messages",
+      "Assistant answers",
+      "Details captured",
+      "Discovery call booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Enquiries answered hours later, between client meetings",
+     "after": "Every enquiry called within a minute"
+    },
+    {
+     "before": "Consultants take first calls with poor-fit prospects",
+     "after": "Consultants speak only to qualified clients"
+    },
+    {
+     "before": "Proposal follow-up depends on who remembers",
+     "after": "Every proposal followed up until the client decides"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "consultancy-addon-1",
+     "name": "Meeting reminders",
+     "description": "Confirms, reminds and reschedules to cut no-shows."
+    },
+    {
+     "id": "consultancy-addon-2",
+     "name": "Proposal follow-up",
+     "description": "Calls after a proposal is sent and logs questions and objections."
+    },
+    {
+     "id": "consultancy-addon-3",
+     "name": "Old-lead reactivation",
+     "description": "Calls past enquiries when you launch a new service or workshop."
+    },
+    {
+     "id": "consultancy-addon-4",
+     "name": "Client check-ins and renewals",
+     "description": "Scheduled calls for feedback, renewals and referrals."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will clients know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does it work with our CRM?",
+     "a": "Yes. We connect to your CRM, calendar and phone system through integrations, APIs or webhooks. If you don't have a CRM, we can set you up on ED-CRM."
+    },
+    {
+     "q": "Which languages does it speak?",
+     "a": "We set the language, accent and voice for each project. English and Hindi are common, and we confirm other languages, such as Arabic, during discovery."
+    }
+   ],
+   "ctaHeading": "Stop losing clients to slow replies",
+   "ctaText": "Book a demo and hear the agent qualify a live enquiry.",
+   "name": "Consultancy",
+   "image": "/assets/images/consultancy.jpg",
+   "catalogueBlurb": "To know more about AI in Consultancy, click on learn more."
+  },
+  {
+   "slug": "saas-company",
+   "source": "https://www.eurodigi.ai/services/industry-specific/saas-company",
+   "pageTitle": "AI Automation Solutions for Saas Company UAE | Saas Company AI Agent UAE",
+   "metaDescription": "Accelerate your SaaS business with AI automation in UAE. Explore AI automation solutions, intelligent AI solutions, and SaaS company AI agents to automate workflows, streamline operations, enhance customer support, and drive business growth.",
+   "eyebrow": "AI for SaaS companies",
+   "headline": "Every sign-up and demo request contacted in under a minute",
+   "description": "AI voice and chat agents that qualify sign-ups, book demos, and follow up on trials around the clock, so your sales team only talks to accounts that fit.",
+   "highlights": [
+    "Answers 24/7",
+    "Human handoff",
+    "Synced to your CRM"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Trials and demo requests go quiet before sales gets to them",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Sign-ups arrive from every time zone, and your team replies during office hours only."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Sales reps spend demos on accounts that were never going to buy."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "Trial users drop off in the first week, and nobody calls to help."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "saas-company-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Outbound calling agent with follow-up",
+     "tagline": "Every sign-up called within a minute",
+     "description": "A voice agent that calls each new sign-up or demo request, has a natural two-way conversation about their use case, and books the demo in your team's calendar.",
+     "features": [
+      "Calls new sign-ups, demo requests and trial users within 60 seconds",
+      "Asks team size, use case, current tool and timeline",
+      "Answers questions on features, plans, integrations and security",
+      "Books, reschedules and reminds for demos",
+      "Retries unanswered calls and follows up on WhatsApp, SMS and email",
+      "Transfers high-fit accounts live to your sales team"
+     ],
+     "deliverables": [
+      "Custom script per segment",
+      "Call recordings and transcripts",
+      "Lead score in your CRM"
+     ],
+     "flow": [
+      "Sign-up comes in",
+      "AI calls in 60 sec",
+      "Account qualified",
+      "Demo booked"
+     ]
+    },
+    {
+     "id": "saas-company-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Lead generation package",
+     "tagline": "A steady flow of qualified accounts, not just sign-ups",
+     "description": "We run the campaigns and pages that bring sign-ups in, and pass each one straight to the AI agent for qualification.",
+     "features": [
+      "Meta and Google ad campaigns for each product or segment",
+      "Landing page with product details and a demo form",
+      "Instant handoff of every lead to the calling agent",
+      "Duplicate and junk sign-ups filtered out",
+      "Weekly report on spend, sign-ups, qualified accounts and demos booked"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Product landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "User signs up",
+      "AI qualifies",
+      "Qualified account to sales"
+     ]
+    },
+    {
+     "id": "saas-company-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel your users use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared memory of each account.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares pricing, feature guides and help articles",
+      "Captures name, company, team size and use case in the chat",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "User messages",
+      "Assistant answers",
+      "Details captured",
+      "Demo booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Demo requests answered the next working day",
+     "after": "Every sign-up called within a minute"
+    },
+    {
+     "before": "Reps demo to every sign-up, fit or not",
+     "after": "Reps demo only to qualified accounts"
+    },
+    {
+     "before": "Trial follow-up depends on who remembers",
+     "after": "Every trial followed up until the user decides"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "saas-company-addon-1",
+     "name": "Demo reminders",
+     "description": "Confirms, reminds and reschedules to cut no-shows."
+    },
+    {
+     "id": "saas-company-addon-2",
+     "name": "Trial onboarding calls",
+     "description": "Checks in during the trial and helps users get set up."
+    },
+    {
+     "id": "saas-company-addon-3",
+     "name": "Renewal and upgrade reminders",
+     "description": "Calls before renewal dates and flags upgrade interest."
+    },
+    {
+     "id": "saas-company-addon-4",
+     "name": "Cancellation feedback",
+     "description": "Asks cancelling users why and logs the reasons."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will users know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does it work with our CRM?",
+     "a": "Yes. We connect to your CRM, calendar and phone system through integrations, APIs or webhooks. If you don't have a CRM, we can set you up on ED-CRM."
+    },
+    {
+     "q": "Which languages does it speak?",
+     "a": "We set the language, accent and voice for each project. English and Hindi are common, and we confirm other languages, such as Arabic, during discovery."
+    }
+   ],
+   "ctaHeading": "Stop losing sign-ups to slow follow-up",
+   "ctaText": "Book a demo and hear the agent qualify a live sign-up.",
+   "name": "SaaS Company",
+   "image": "/assets/images/saas-company.jpg",
+   "catalogueBlurb": "To know more about AI in SaaS Company, click on learn more."
+  },
+  {
+   "slug": "insurance-company",
+   "source": "https://www.eurodigi.ai/services/industry-specific/insurance-company",
+   "pageTitle": "AI Automation Solutions for Insurance Services UAE - Euro Digi",
+   "metaDescription": "Transform your insurance business with AI automation in UAE. Explore AI automation solutions and intelligent AI solutions for insurance companies to automate claims processing, streamline policy management, enhance customer service, and improve operational efficiency.",
+   "eyebrow": "AI for insurance",
+   "headline": "Every policy enquiry called back in under a minute",
+   "description": "AI voice and chat agents that call, qualify, and book advisor calls around the clock, and remind customers before their renewal date, so your advisors only talk to ready buyers.",
+   "highlights": [
+    "Answers 24/7",
+    "Human handoff",
+    "Synced to your CRM"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Quote requests go cold and renewals slip past",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Quote requests come in from comparison sites and ads at all hours, and your team calls back the next day."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Advisors spend the day dialling people who only wanted a rough price."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "Renewal reminders are made by hand, so policies lapse without a call."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "insurance-company-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Outbound calling agent with follow-up",
+     "tagline": "Every quote request called within a minute",
+     "description": "A voice agent that calls each new enquiry, has a natural two-way conversation about the cover they need, and books a call with your advisor.",
+     "features": [
+      "Calls new enquiries from comparison sites, ads and your website within 60 seconds",
+      "Asks type of cover, family or vehicle details, budget and renewal date",
+      "Answers general questions on plans, documents and claims from your approved script",
+      "Books, reschedules and reminds for advisor calls",
+      "Retries unanswered calls and follows up on WhatsApp, SMS and email",
+      "Transfers ready customers live to a licensed advisor"
+     ],
+     "deliverables": [
+      "Approved script per product",
+      "Call recordings and transcripts",
+      "Lead score in your CRM"
+     ],
+     "flow": [
+      "Enquiry comes in",
+      "AI calls in 60 sec",
+      "Customer qualified",
+      "Advisor call booked"
+     ]
+    },
+    {
+     "id": "insurance-company-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Lead generation package",
+     "tagline": "A steady flow of customers, not just phone numbers",
+     "description": "We run the campaigns and pages that bring enquiries in, and pass each one straight to the AI agent for qualification.",
+     "features": [
+      "Meta and Google ad campaigns for each product line",
+      "Landing page with plan details and a quote form",
+      "Instant handoff of every lead to the calling agent",
+      "Duplicate and junk leads filtered out",
+      "Weekly report on spend, leads, qualified leads and advisor calls booked"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Product landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Customer enquires",
+      "AI qualifies",
+      "Qualified lead to advisor"
+     ]
+    },
+    {
+     "id": "insurance-company-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel customers use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared memory of each customer.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares plan brochures, document checklists and claim steps",
+      "Captures name, number, cover type and renewal date in the chat",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Customer messages",
+      "Assistant answers",
+      "Details captured",
+      "Advisor call booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Quote requests called back hours later or the next day",
+     "after": "Every enquiry called within a minute"
+    },
+    {
+     "before": "Advisors dial every lead by hand",
+     "after": "Advisors speak only to qualified customers"
+    },
+    {
+     "before": "Renewals chased only when someone remembers",
+     "after": "Every renewal reminded ahead of the due date"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "insurance-company-addon-1",
+     "name": "Renewal reminders",
+     "description": "Calls before the due date and confirms or passes to an advisor."
+    },
+    {
+     "id": "insurance-company-addon-2",
+     "name": "Lapsed-policy reactivation",
+     "description": "Calls customers whose policies have lapsed."
+    },
+    {
+     "id": "insurance-company-addon-3",
+     "name": "Claim status updates",
+     "description": "Tells customers where their claim stands and what is pending."
+    },
+    {
+     "id": "insurance-company-addon-4",
+     "name": "Document and payment reminders",
+     "description": "Follows up on missing documents and premiums due."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will customers know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does the agent give insurance advice?",
+     "a": "No. It works from your approved script for general product information and qualification. Recommendations and policy sales stay with your licensed advisors."
+    },
+    {
+     "q": "Does it work with our CRM?",
+     "a": "Yes. We connect to your CRM, calendar and phone system through integrations, APIs or webhooks. If you don't have a CRM, we can set you up on ED-CRM."
+    }
+   ],
+   "ctaHeading": "Stop losing customers to slow callbacks",
+   "ctaText": "Book a demo and hear the agent handle a live quote request.",
+   "name": "Insurance Company",
+   "image": "/assets/images/insurance-company.jpg",
+   "catalogueBlurb": "To know more about AI in Insurance Company, click on learn more."
+  },
+  {
+   "slug": "banking-system",
+   "source": "https://www.eurodigi.ai/services/industry-specific/banking-system",
+   "pageTitle": "AI Automation Solutions for Banking Services UAE | Banking AI Agent UAE",
+   "metaDescription": "Transform banking operations with AI automation in UAE. Explore AI solutions, AI automation solutions, and intelligent banking AI agents to streamline transactions, automate workflows, enhance customer experiences, and improve operational efficiency.",
+   "eyebrow": "AI for banking and finance",
+   "headline": "Every loan and card enquiry called back in under a minute",
+   "description": "AI voice and chat agents that call, pre-qualify, and book relationship-manager calls around the clock, so your team only speaks to eligible applicants.",
+   "highlights": [
+    "Answers 24/7",
+    "Human handoff",
+    "Synced to your CRM"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Applicants move to another lender before your team calls",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Loan and card enquiries come in at all hours, and your team calls back the next day."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Relationship managers spend the day dialling applicants who don't meet basic criteria."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "Applications stall on missing documents because nobody follows up."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "banking-system-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Outbound calling agent with follow-up",
+     "tagline": "Every enquiry called within a minute",
+     "description": "A voice agent that calls each new enquiry, has a natural two-way conversation about what the applicant needs, and books a call with your relationship manager.",
+     "features": [
+      "Calls new enquiries from your website, ads and partner channels within 60 seconds",
+      "Asks product, amount, employment type and income range",
+      "Answers general questions on products, documents and process from your approved script",
+      "Books, reschedules and reminds for relationship-manager calls",
+      "Retries unanswered calls and follows up on WhatsApp, SMS and email",
+      "Transfers eligible applicants live to your team"
+     ],
+     "deliverables": [
+      "Approved script per product",
+      "Call recordings and transcripts",
+      "Lead score in your CRM"
+     ],
+     "flow": [
+      "Enquiry comes in",
+      "AI calls in 60 sec",
+      "Applicant pre-qualified",
+      "RM call booked"
+     ]
+    },
+    {
+     "id": "banking-system-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Lead generation package",
+     "tagline": "A steady flow of eligible applicants, not just phone numbers",
+     "description": "We run the campaigns and pages that bring enquiries in, and pass each one straight to the AI agent for pre-qualification.",
+     "features": [
+      "Meta and Google ad campaigns for each product",
+      "Landing page with product details and an enquiry form",
+      "Instant handoff of every lead to the calling agent",
+      "Duplicate and junk leads filtered out",
+      "Weekly report on spend, leads, pre-qualified leads and calls booked"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Product landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Applicant enquires",
+      "AI pre-qualifies",
+      "Qualified lead to RM"
+     ]
+    },
+    {
+     "id": "banking-system-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel customers use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared memory of each customer.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares product sheets, document checklists and branch locations",
+      "Captures name, number, product and amount in the chat",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Customer messages",
+      "Assistant answers",
+      "Details captured",
+      "RM call booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Enquiries called back hours later or the next day",
+     "after": "Every enquiry called within a minute"
+    },
+    {
+     "before": "Relationship managers dial every lead by hand",
+     "after": "RMs speak only to pre-qualified applicants"
+    },
+    {
+     "before": "Document follow-up depends on who remembers",
+     "after": "Every application followed up until documents are complete"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "banking-system-addon-1",
+     "name": "Document collection reminders",
+     "description": "Follows up until the application file is complete."
+    },
+    {
+     "id": "banking-system-addon-2",
+     "name": "Payment reminders",
+     "description": "Calls before the due date and logs the customer's response."
+    },
+    {
+     "id": "banking-system-addon-3",
+     "name": "Dormant-customer reactivation",
+     "description": "Calls existing customers about new products and offers."
+    },
+    {
+     "id": "banking-system-addon-4",
+     "name": "Service feedback calls",
+     "description": "Asks about the branch or service experience and flags complaints."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will customers know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does the agent ask for PINs, passwords or OTPs?",
+     "a": "No. It never asks for PINs, passwords, OTPs or card numbers. It collects only the details you approve for pre-qualification, and your team handles anything sensitive."
+    },
+    {
+     "q": "Does it work with our CRM?",
+     "a": "Yes. We connect to your CRM, calendar and phone system through integrations, APIs or webhooks. If you don't have a CRM, we can set you up on ED-CRM."
+    }
+   ],
+   "ctaHeading": "Stop losing applicants to slow callbacks",
+   "ctaText": "Book a demo and hear the agent handle a live loan enquiry.",
+   "name": "Banking System",
+   "image": "/assets/images/banking-system.jpg",
+   "catalogueBlurb": "To know more about AI in Banking System, click on learn more."
+  },
+  {
+   "slug": "solar-companies",
+   "source": "https://www.eurodigi.ai/services/industry-specific/solar-companies",
+   "pageTitle": "AI Automation Solutions for Solar Industries UAE | Solar Industries AI Agent UAE",
+   "metaDescription": "Transform your solar business with AI automation in UAE. Explore AI automation solutions, intelligent AI solutions, and solar industry AI agents to optimize energy operations, automate workflows, improve efficiency, and drive sustainable business growth.",
+   "eyebrow": "AI for solar companies",
+   "headline": "Every solar enquiry called back in under a minute",
+   "description": "AI voice and chat agents that call, qualify, and book site surveys around the clock, so your sales team only visits serious customers with suitable properties.",
+   "highlights": [
+    "Answers 24/7",
+    "Human handoff",
+    "Synced to your CRM"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Solar enquiries go cold before anyone calls",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Enquiries from ads and your website arrive at all hours, and your team calls back the next day."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Sales staff drive to surveys for properties that were never suitable."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "Quotes go out, and nobody follows up after the second attempt."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "solar-companies-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Outbound calling agent with follow-up",
+     "tagline": "Every enquiry called within a minute",
+     "description": "A voice agent that calls each new enquiry, has a natural two-way conversation about the property and its power use, and books the site survey in your team's calendar.",
+     "features": [
+      "Calls new leads from ads, your website and referrals within 60 seconds",
+      "Asks property type, roof ownership, monthly bill and location",
+      "Answers questions on system sizes, savings, financing and warranty from your approved script",
+      "Books, reschedules and reminds for site surveys",
+      "Retries unanswered calls and follows up on WhatsApp, SMS and email",
+      "Transfers ready customers live to your sales manager"
+     ],
+     "deliverables": [
+      "Custom script per customer type",
+      "Call recordings and transcripts",
+      "Lead score in your CRM"
+     ],
+     "flow": [
+      "Lead comes in",
+      "AI calls in 60 sec",
+      "Customer qualified",
+      "Site survey booked"
+     ]
+    },
+    {
+     "id": "solar-companies-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Lead generation package",
+     "tagline": "A steady flow of suitable customers, not just phone numbers",
+     "description": "We run the campaigns and pages that bring enquiries in, and pass each one straight to the AI agent for qualification.",
+     "features": [
+      "Meta and Google ad campaigns for homes and businesses",
+      "Landing page with a savings overview and an enquiry form",
+      "Instant handoff of every lead to the calling agent",
+      "Duplicate and junk leads filtered out",
+      "Weekly report on spend, leads, qualified leads and surveys booked"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Solar landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Customer enquires",
+      "AI qualifies",
+      "Qualified lead to sales"
+     ]
+    },
+    {
+     "id": "solar-companies-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel customers use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared memory of each customer.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares brochures, system options and photos of past installations",
+      "Captures name, number, location and monthly bill in the chat",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Customer messages",
+      "Assistant answers",
+      "Details captured",
+      "Site survey booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Leads called back hours later or the next day",
+     "after": "Every lead called within a minute"
+    },
+    {
+     "before": "Sales staff visit every enquiry, suitable or not",
+     "after": "Surveys booked only for qualified properties"
+    },
+    {
+     "before": "Quote follow-up depends on who remembers",
+     "after": "Every quote followed up until the customer decides"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "solar-companies-addon-1",
+     "name": "Survey and installation reminders",
+     "description": "Confirms, reminds and reschedules to cut wasted visits."
+    },
+    {
+     "id": "solar-companies-addon-2",
+     "name": "Quote follow-up",
+     "description": "Calls after a quote is sent and logs questions and objections."
+    },
+    {
+     "id": "solar-companies-addon-3",
+     "name": "Old-lead reactivation",
+     "description": "Calls past enquiries when prices or incentives change."
+    },
+    {
+     "id": "solar-companies-addon-4",
+     "name": "Maintenance reminders",
+     "description": "Reminds existing customers about cleaning and service visits."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will customers know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does it work with our CRM?",
+     "a": "Yes. We connect to your CRM, calendar and phone system through integrations, APIs or webhooks. If you don't have a CRM, we can set you up on ED-CRM."
+    },
+    {
+     "q": "Which languages does it speak?",
+     "a": "We set the language, accent and voice for each project. English and Hindi are common, and we confirm other languages, such as Arabic, during discovery."
+    }
+   ],
+   "ctaHeading": "Stop losing solar customers to slow callbacks",
+   "ctaText": "Book a demo and hear the agent handle a live solar enquiry.",
+   "name": "Solar Companies",
+   "image": "/assets/images/solar-companies.jpg",
+   "catalogueBlurb": "To know more about AI in Solar Companies, click on learn more."
+  },
+  {
+   "slug": "digital-marketing",
+   "source": "https://www.eurodigi.ai/services/industry-specific/digital-marketing",
+   "pageTitle": "AI Digital Marketing Services in UAE | AI Solutions for Marketing Company in UAE",
+   "metaDescription": "Transform your marketing strategy with AI digital marketing services in UAE. Discover AI solutions for marketing companies and partner with an AI digital marketing agency to automate campaigns, optimize performance, enhance customer engagement, and drive business growth.",
+   "eyebrow": "AI digital marketing",
+   "headline": "Campaigns that bring leads, AI that follows up on every one",
+   "description": "We run your campaigns and connect them to AI voice and chat agents that call, qualify, and book every lead around the clock, so no lead you paid for is left waiting.",
+   "highlights": [
+    "Campaigns managed for you",
+    "AI follow-up 24/7",
+    "Synced to your CRM"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "You pay for leads, then they wait hours for a call",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Campaigns bring leads in at all hours, and your team calls them back the next day."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Reports show clicks and impressions, not qualified leads or sales conversations."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "Comments and DMs on your ads sit unanswered while the buyer is still interested."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "digital-marketing-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Lead generation campaigns",
+     "tagline": "A steady flow of buyers, not just clicks",
+     "description": "We plan, launch and manage the campaigns and pages that bring enquiries in, and pass each one straight to the AI agent for qualification.",
+     "features": [
+      "Meta and Google ad campaigns for each product or service",
+      "Audience targeting and messages matched to each audience",
+      "Landing page with your offer and an enquiry form",
+      "Instant handoff of every lead to the calling agent",
+      "Duplicate and junk leads filtered out",
+      "Weekly report on spend, leads, qualified leads and calls booked"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Campaign landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Buyer enquires",
+      "AI qualifies",
+      "Qualified lead to sales"
+     ]
+    },
+    {
+     "id": "digital-marketing-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Outbound calling agent with follow-up",
+     "tagline": "Every lead called within a minute",
+     "description": "A voice agent that calls each new lead, has a natural two-way conversation about what they need, and books a call or visit in your team's calendar.",
+     "features": [
+      "Calls new leads from ads, landing pages and your website within 60 seconds",
+      "Asks need, budget, location and timeline",
+      "Answers questions on your products, prices and offers from your approved script",
+      "Books, reschedules and reminds for sales calls and visits",
+      "Retries unanswered calls and follows up on WhatsApp, SMS and email",
+      "Transfers hot leads live to your sales team"
+     ],
+     "deliverables": [
+      "Custom script per campaign",
+      "Call recordings and transcripts",
+      "Lead score in your CRM"
+     ],
+     "flow": [
+      "Lead comes in",
+      "AI calls in 60 sec",
+      "Lead qualified",
+      "Sales call booked"
+     ]
+    },
+    {
+     "id": "digital-marketing-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel your buyers use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared memory of each buyer.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares brochures, price lists, offers and location pins",
+      "Captures name, number, need and budget in the chat",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Buyer messages",
+      "Assistant answers",
+      "Details captured",
+      "Sales call booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Leads called back hours later or the next day",
+     "after": "Every lead called within a minute"
+    },
+    {
+     "before": "Reports show clicks and impressions",
+     "after": "Reports show qualified leads and calls booked"
+    },
+    {
+     "before": "Comments and DMs answered when someone has time",
+     "after": "Every message answered instantly"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "digital-marketing-addon-1",
+     "name": "AI-produced ads",
+     "description": "Professional-quality ads made without models, voice talent or a film crew."
+    },
+    {
+     "id": "digital-marketing-addon-2",
+     "name": "WhatsApp Business campaigns",
+     "description": "Storefront, enquiry and payment flows with automated follow-up."
+    },
+    {
+     "id": "digital-marketing-addon-3",
+     "name": "ED-CRM",
+     "description": "Leads from every channel in one pipeline, with sales visibility."
+    },
+    {
+     "id": "digital-marketing-addon-4",
+     "name": "AI Website Builder",
+     "description": "Conversion-ready, mobile-first websites and landing pages."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will leads know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does it work with our CRM?",
+     "a": "Yes. We connect to your CRM, calendar and phone system through integrations, APIs or webhooks. If you don't have a CRM, we can set you up on ED-CRM."
+    },
+    {
+     "q": "Which languages does it speak?",
+     "a": "We set the language, accent and voice for each project. English and Hindi are common, and we confirm other languages, such as Arabic, during discovery."
+    }
+   ],
+   "ctaHeading": "Stop paying for leads nobody calls",
+   "ctaText": "Book a demo and hear the agent follow up on a live ad lead.",
+   "name": "Digital Marketing",
+   "image": "/assets/images/industries-digital-marketing.jpg",
+   "catalogueBlurb": "To know more about AI in Digital Marketing, click on learn more."
+  },
+  {
+   "slug": "ecommerce",
+   "source": "https://www.eurodigi.ai/services/industry-specific/ecommerce",
+   "pageTitle": "AI Automation Solutions for Ecommerce UAE - Euro Digi",
+   "metaDescription": "Boost your online store with AI automation in UAE. Explore AI automation solutions and intelligent AI solutions for ecommerce to automate business operations, streamline order management, enhance customer experiences, and drive sales growth.",
+   "eyebrow": "AI for ecommerce",
+   "headline": "Every abandoned cart followed up, every order confirmed",
+   "description": "AI voice and chat agents that follow up on abandoned carts, confirm orders, and answer shoppers around the clock, so your team spends its time on fulfilment, not phone calls.",
+   "highlights": [
+    "Answers 24/7",
+    "Human handoff",
+    "Synced to your store"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Most shoppers leave before they pay",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Shoppers add to cart and leave, and a reminder email is the only follow-up they get."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Cash-on-delivery orders are refused at the door because nobody confirmed them."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "Questions on delivery, sizes and returns sit unanswered in chat and DMs."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "ecommerce-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Cart and order calling agent",
+     "tagline": "Every abandoned cart and new order followed up",
+     "description": "A voice agent that calls shoppers who left without paying, answers their questions, and confirms cash-on-delivery orders before you ship.",
+     "features": [
+      "Calls shoppers who abandoned a cart and helps them complete the order",
+      "Confirms cash-on-delivery orders and delivery addresses before dispatch",
+      "Answers questions on delivery, payment, sizes and returns from your approved script",
+      "Sends the checkout or payment link on WhatsApp and SMS",
+      "Retries unanswered calls and follows up on WhatsApp, SMS and email",
+      "Transfers complaints and high-value orders to your team"
+     ],
+     "deliverables": [
+      "Custom script per store",
+      "Call recordings and transcripts",
+      "Outcome logged on each order"
+     ],
+     "flow": [
+      "Cart abandoned",
+      "AI calls shopper",
+      "Questions answered",
+      "Order confirmed"
+     ]
+    },
+    {
+     "id": "ecommerce-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Sales campaign package",
+     "tagline": "A steady flow of buyers, not just visitors",
+     "description": "We run the campaigns and pages that bring shoppers in, and pass every enquiry and abandoned cart straight to the AI agent.",
+     "features": [
+      "Meta and Google ad campaigns for your products and offers",
+      "Landing page for each offer or collection",
+      "Instant handoff of enquiries and abandoned carts to the calling agent",
+      "Duplicate and junk enquiries filtered out",
+      "Weekly report on spend, orders and carts recovered"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Offer landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Shopper visits",
+      "AI follows up",
+      "Order placed"
+     ]
+    },
+    {
+     "id": "ecommerce-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel shoppers use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared memory of each shopper.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares product details, size guides, delivery times and return policy",
+      "Captures name, number and the product the shopper wants",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Shopper messages",
+      "Assistant answers",
+      "Details captured",
+      "Order placed"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Abandoned carts get one reminder email",
+     "after": "Every abandoned cart called and followed up"
+    },
+    {
+     "before": "COD orders shipped without confirmation",
+     "after": "COD orders confirmed before dispatch"
+    },
+    {
+     "before": "Chat and DM questions answered hours later",
+     "after": "Shoppers answered instantly on every channel"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "ecommerce-addon-1",
+     "name": "WhatsApp storefront",
+     "description": "Product catalogue, enquiry and payment flows inside WhatsApp."
+    },
+    {
+     "id": "ecommerce-addon-2",
+     "name": "Delivery updates",
+     "description": "Tells shoppers when their order ships and when it will arrive."
+    },
+    {
+     "id": "ecommerce-addon-3",
+     "name": "Review and feedback requests",
+     "description": "Asks for a rating after delivery and flags complaints."
+    },
+    {
+     "id": "ecommerce-addon-4",
+     "name": "Win-back calls",
+     "description": "Calls past customers about new arrivals and offers."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will shoppers know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does it work with our online store?",
+     "a": "Yes. We connect to your store platform, CRM and WhatsApp through integrations, APIs or webhooks, and confirm the method during discovery."
+    },
+    {
+     "q": "Which languages does it speak?",
+     "a": "We set the language, accent and voice for each project. English and Hindi are common, and we confirm other languages, such as Arabic, during discovery."
+    }
+   ],
+   "ctaHeading": "Stop losing orders to abandoned carts",
+   "ctaText": "Book a demo and hear the agent follow up on a live abandoned cart.",
+   "name": "Ecommerce",
+   "image": "/assets/images/industries-ecommerce.jpg",
+   "catalogueBlurb": "To know more about AI in Ecommerce, click on learn more."
+  },
+  {
+   "slug": "education",
+   "source": "https://www.eurodigi.ai/services/industry-specific/education",
+   "pageTitle": "AI Automation Solutions for Education Industry UAE - Euro Digi",
+   "metaDescription": "Transform the education sector with AI automation in UAE. Explore AI automation solutions and intelligent AI solutions for the education industry to streamline administrative tasks, enhance student experiences, and improve institutional efficiency.",
+   "eyebrow": "AI for education",
+   "headline": "Every admission enquiry called back in under a minute",
+   "description": "AI voice and chat agents that call, qualify, and book counselling sessions around the clock, so your admissions team only talks to serious applicants.",
+   "highlights": [
+    "Answers 24/7",
+    "Human handoff",
+    "Synced to your CRM"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Admission enquiries go cold before anyone calls",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Enquiries from ads, fairs and your website peak in admission season, and your team calls back days later."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Counsellors spend the day dialling people who only wanted the fee structure."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "Applications stall on missing documents and fees because nobody follows up."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "education-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Outbound calling agent with follow-up",
+     "tagline": "Every enquiry called within a minute",
+     "description": "A voice agent that calls each new enquiry, has a natural two-way conversation about the course or school place they want, and books a counselling session or campus visit.",
+     "features": [
+      "Calls new enquiries from ads, your website and education fairs within 60 seconds",
+      "Asks course or grade, intake, budget and location",
+      "Answers questions on courses, fees, eligibility and schedules from your approved script",
+      "Books, reschedules and reminds for counselling sessions and campus visits",
+      "Retries unanswered calls and follows up on WhatsApp, SMS and email",
+      "Transfers ready applicants live to a counsellor"
+     ],
+     "deliverables": [
+      "Custom script per course",
+      "Call recordings and transcripts",
+      "Lead score in your CRM"
+     ],
+     "flow": [
+      "Enquiry comes in",
+      "AI calls in 60 sec",
+      "Applicant qualified",
+      "Counselling booked"
+     ]
+    },
+    {
+     "id": "education-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Lead generation package",
+     "tagline": "A steady flow of applicants, not just phone numbers",
+     "description": "We run the campaigns and pages that bring enquiries in, and pass each one straight to the AI agent for qualification.",
+     "features": [
+      "Meta and Google ad campaigns for each course or intake",
+      "Landing page with course details and an enquiry form",
+      "Instant handoff of every lead to the calling agent",
+      "Duplicate and junk leads filtered out",
+      "Weekly report on spend, leads, qualified leads and sessions booked"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Course landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Applicant enquires",
+      "AI qualifies",
+      "Qualified lead to counsellor"
+     ]
+    },
+    {
+     "id": "education-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel students and parents use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared memory of each applicant.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares brochures, fee structures, course outlines and campus location",
+      "Captures name, number, course and intake in the chat",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Applicant messages",
+      "Assistant answers",
+      "Details captured",
+      "Counselling booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Enquiries called back days later in admission season",
+     "after": "Every enquiry called within a minute"
+    },
+    {
+     "before": "Counsellors dial every enquiry by hand",
+     "after": "Counsellors speak only to qualified applicants"
+    },
+    {
+     "before": "Application follow-up depends on who remembers",
+     "after": "Every application followed up until it is complete"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "education-addon-1",
+     "name": "Session and visit reminders",
+     "description": "Confirms, reminds and reschedules to cut no-shows."
+    },
+    {
+     "id": "education-addon-2",
+     "name": "Application and document reminders",
+     "description": "Follows up until the application file is complete."
+    },
+    {
+     "id": "education-addon-3",
+     "name": "Fee reminders",
+     "description": "Calls before the due date and logs the response."
+    },
+    {
+     "id": "education-addon-4",
+     "name": "Old-lead reactivation",
+     "description": "Calls past enquiries when a new intake or course opens."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will applicants know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does it work with our CRM?",
+     "a": "Yes. We connect to your CRM, calendar and phone system through integrations, APIs or webhooks. If you don't have a CRM, we can set you up on ED-CRM."
+    },
+    {
+     "q": "Which languages does it speak?",
+     "a": "We set the language, accent and voice for each project. English and Hindi are common, and we confirm other languages, such as Arabic, during discovery."
+    }
+   ],
+   "ctaHeading": "Stop losing applicants to slow callbacks",
+   "ctaText": "Book a demo and hear the agent handle a live admission enquiry.",
+   "name": "Education",
+   "image": "/assets/images/industries-education.jpg",
+   "catalogueBlurb": "To know more about AI in Education, click on learn more."
+  },
+  {
+   "slug": "law-firms",
+   "source": "https://www.eurodigi.ai/services/industry-specific/law-firms",
+   "pageTitle": "AI Automation Solutions for Law Firms UAE - Euro Digi",
+   "metaDescription": "Streamline legal operations with AI automation for law firms in UAE. Discover AI automation solutions and intelligent AI solutions for law firms to improve efficiency, automate workflows, and enhance client management.",
+   "eyebrow": "AI for law firms",
+   "headline": "Every new client enquiry answered in under a minute",
+   "description": "AI voice and chat agents that respond to enquiries, capture the details of the matter, and book consultations around the clock, so your lawyers spend their time on client work.",
+   "highlights": [
+    "Answers 24/7",
+    "Hands over to your team",
+    "Synced to your CRM"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Clients call the next firm when nobody answers",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Enquiries arrive while your lawyers are in court or in meetings, and replies wait until the evening."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Lawyers and paralegals spend unbilled hours on first calls outside the firm's practice areas."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "Fee quotes and engagement letters go out, and nobody follows up."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "law-firms-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Intake calling agent with follow-up",
+     "tagline": "Every enquiry called within a minute",
+     "description": "A voice agent that calls each new enquiry, has a natural two-way conversation to understand the matter, and books a consultation in your lawyer's calendar.",
+     "features": [
+      "Calls new enquiries from your website, ads and missed calls within 60 seconds",
+      "Asks the type of matter, the other parties involved, urgency and preferred language",
+      "Answers general questions on practice areas, fees and process from your approved script",
+      "Books, reschedules and reminds for consultations",
+      "Retries unanswered calls and follows up on WhatsApp, SMS and email",
+      "Transfers urgent matters live to your team"
+     ],
+     "deliverables": [
+      "Approved script per practice area",
+      "Call recordings and transcripts",
+      "Intake notes in your CRM"
+     ],
+     "flow": [
+      "Enquiry comes in",
+      "AI calls in 60 sec",
+      "Matter captured",
+      "Consultation booked"
+     ]
+    },
+    {
+     "id": "law-firms-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Client enquiry package",
+     "tagline": "A steady flow of relevant enquiries, not just clicks",
+     "description": "We run the campaigns and pages that bring enquiries in for your practice areas, and pass each one straight to the AI agent for intake.",
+     "features": [
+      "Meta and Google ad campaigns for each practice area",
+      "Landing page with your services, team and an enquiry form",
+      "Ad copy and pages approved by your firm before they go live",
+      "Instant handoff of every enquiry to the calling agent",
+      "Weekly report on spend, enquiries and consultations booked"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Practice-area landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Client enquires",
+      "AI completes intake",
+      "Consultation booked"
+     ]
+    },
+    {
+     "id": "law-firms-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel clients use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared record of each conversation.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares practice-area guides, fee information and document checklists",
+      "Captures name, number, type of matter and preferred time",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Client messages",
+      "Assistant answers",
+      "Details captured",
+      "Consultation booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Enquiries answered hours later, after court or meetings",
+     "after": "Every enquiry called within a minute"
+    },
+    {
+     "before": "Lawyers take first calls outside their practice areas",
+     "after": "Lawyers speak only to relevant, screened enquiries"
+    },
+    {
+     "before": "Fee quote follow-up depends on who remembers",
+     "after": "Every quote followed up until the client decides"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "law-firms-addon-1",
+     "name": "Consultation reminders",
+     "description": "Confirms, reminds and reschedules to cut no-shows."
+    },
+    {
+     "id": "law-firms-addon-2",
+     "name": "Document collection reminders",
+     "description": "Follows up until the client has sent every document."
+    },
+    {
+     "id": "law-firms-addon-3",
+     "name": "Fee and invoice reminders",
+     "description": "Calls before the due date and logs the client's response."
+    },
+    {
+     "id": "law-firms-addon-4",
+     "name": "Client feedback calls",
+     "description": "Asks about the experience when a matter closes."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will clients know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does the agent give legal advice?",
+     "a": "No. It handles intake, bookings and general information from your approved script. Legal questions go to your lawyers."
+    },
+    {
+     "q": "Does it work with our CRM?",
+     "a": "Yes. We connect to your CRM, calendar and phone system through integrations, APIs or webhooks. If you don't have a CRM, we can set you up on ED-CRM."
+    }
+   ],
+   "ctaHeading": "Stop losing clients to unanswered calls",
+   "ctaText": "Book a demo and hear the agent handle a live client enquiry.",
+   "name": "Law Firms",
+   "image": "/assets/images/industries-law-firms.jpg",
+   "catalogueBlurb": "To know more about AI in Law Firms, click on learn more."
+  },
+  {
+   "slug": "logistics",
+   "source": "https://www.eurodigi.ai/services/industry-specific/logistics",
+   "pageTitle": "AI Automation Solutions for Logistics UAE - Euro Digi",
+   "metaDescription": "Optimize your logistics business with AI automation in UAE. Explore AI automation solutions and intelligent AI solutions for logistics to streamline supply chain operations, automate workflows, improve delivery efficiency, and enhance business productivity.",
+   "eyebrow": "AI for logistics",
+   "headline": "Every shipping enquiry called back in under a minute",
+   "description": "AI voice and chat agents that call, capture the shipment details, and book a call with your sales team around the clock, so your team only quotes on real, well-defined jobs.",
+   "highlights": [
+    "Answers 24/7",
+    "Human handoff",
+    "Synced to your CRM"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Quote requests go to the company that answers first",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Quote requests arrive by form, call and WhatsApp at all hours, and your team replies the next day."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Sales staff chase missing details, such as weight, dimensions and dates, before they can quote."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "Customers call all day to ask where their shipment is, and it ties up your operations team."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "logistics-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Outbound calling agent with follow-up",
+     "tagline": "Every quote request called within a minute",
+     "description": "A voice agent that calls each new enquiry, has a natural two-way conversation about the shipment, and books a call with your sales team.",
+     "features": [
+      "Calls new enquiries from your website, ads and partner channels within 60 seconds",
+      "Asks origin, destination, cargo type, weight, volume and dates",
+      "Answers general questions on services, routes and documents from your approved script",
+      "Books, reschedules and reminds for sales calls",
+      "Retries unanswered calls and follows up on WhatsApp, SMS and email",
+      "Transfers urgent shipments live to your team"
+     ],
+     "deliverables": [
+      "Custom script per service",
+      "Call recordings and transcripts",
+      "Shipment details in your CRM"
+     ],
+     "flow": [
+      "Enquiry comes in",
+      "AI calls in 60 sec",
+      "Shipment details captured",
+      "Sales call booked"
+     ]
+    },
+    {
+     "id": "logistics-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Lead generation package",
+     "tagline": "A steady flow of shippers, not just phone numbers",
+     "description": "We run the campaigns and pages that bring enquiries in, and pass each one straight to the AI agent for qualification.",
+     "features": [
+      "Meta and Google ad campaigns for each service or route",
+      "Landing page with your services and a quote form",
+      "Instant handoff of every lead to the calling agent",
+      "Duplicate and junk leads filtered out",
+      "Weekly report on spend, leads, qualified leads and calls booked"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Service landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Customer enquires",
+      "AI qualifies",
+      "Qualified lead to sales"
+     ]
+    },
+    {
+     "id": "logistics-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel customers use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared memory of each customer.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares service sheets, document checklists and branch locations",
+      "Captures name, company, route and cargo details in the chat",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Customer messages",
+      "Assistant answers",
+      "Details captured",
+      "Sales call booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Quote requests answered hours later or the next day",
+     "after": "Every enquiry called within a minute"
+    },
+    {
+     "before": "Sales staff chase missing shipment details",
+     "after": "Every enquiry arrives with the shipment details"
+    },
+    {
+     "before": "Quote follow-up depends on who remembers",
+     "after": "Every quote followed up until the customer decides"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "logistics-addon-1",
+     "name": "Shipment status updates",
+     "description": "Tells customers where their shipment stands, from your system."
+    },
+    {
+     "id": "logistics-addon-2",
+     "name": "Delivery and pickup confirmations",
+     "description": "Confirms the slot with the receiver before the driver leaves."
+    },
+    {
+     "id": "logistics-addon-3",
+     "name": "Payment reminders",
+     "description": "Calls before invoices fall due and logs the response."
+    },
+    {
+     "id": "logistics-addon-4",
+     "name": "Customer feedback calls",
+     "description": "Asks about the delivery and flags complaints to your team."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will customers know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does it work with our CRM?",
+     "a": "Yes. We connect to your CRM, calendar and phone system through integrations, APIs or webhooks. If you don't have a CRM, we can set you up on ED-CRM."
+    },
+    {
+     "q": "Which languages does it speak?",
+     "a": "We set the language, accent and voice for each project. English and Hindi are common, and we confirm other languages, such as Arabic, during discovery."
+    }
+   ],
+   "ctaHeading": "Stop losing shipments to slow quotes",
+   "ctaText": "Book a demo and hear the agent handle a live quote request.",
+   "name": "Logistics",
+   "image": "/assets/images/testimonials-logistics.png",
+   "catalogueBlurb": "To know more about AI in Logistics, click on learn more."
+  },
+  {
+   "slug": "restaurants",
+   "source": "https://www.eurodigi.ai/services/industry-specific/restaurants",
+   "pageTitle": "AI Automation Solutions for Restaurants UAE - Euro Digi",
+   "metaDescription": "Transform your restaurant business with AI automation in UAE. Discover AI automation solutions and intelligent AI solutions for restaurants to streamline operations, automate workflows, improve customer experiences, and boost efficiency.",
+   "eyebrow": "AI for restaurants",
+   "headline": "Every booking call answered, every reservation confirmed",
+   "description": "AI voice and chat agents that take reservations, answer questions on your menu and timings, and confirm bookings around the clock, so your staff can focus on the guests in front of them.",
+   "highlights": [
+    "Answers 24/7",
+    "Hands over to staff",
+    "Synced to your bookings"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Missed calls are empty tables",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Guests call during the dinner rush, when nobody is free to pick up the phone."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Staff leave the floor to answer the same questions on timings, menu and location."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "No-shows on busy nights leave tables empty that could have been rebooked."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "restaurants-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Reservation calling agent with reminders",
+     "tagline": "Every booking enquiry answered on the first call",
+     "description": "A voice agent that calls back each missed call and enquiry, answers common questions about your restaurant, and takes the reservation.",
+     "features": [
+      "Calls back missed calls, website and ad enquiries within 60 seconds",
+      "Asks date, time, number of guests and any special requests",
+      "Answers questions on menu, timings, location and parking from your approved script",
+      "Books, changes and cancels reservations",
+      "Sends confirmations and reminders on WhatsApp and SMS",
+      "Transfers large-group and event enquiries to your manager"
+     ],
+     "deliverables": [
+      "Custom script per outlet",
+      "Call recordings and transcripts",
+      "Bookings in your system"
+     ],
+     "flow": [
+      "Guest enquires",
+      "AI calls in 60 sec",
+      "Details taken",
+      "Table booked"
+     ]
+    },
+    {
+     "id": "restaurants-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Guest enquiry package",
+     "tagline": "A steady flow of bookings, not just likes",
+     "description": "We run the campaigns and pages that bring enquiries in for your offers, events and catering, and pass each one straight to the AI agent to book.",
+     "features": [
+      "Meta and Google ad campaigns for offers, events and catering",
+      "Landing page with your menu, photos and a booking form",
+      "Instant handoff of every enquiry to the calling agent",
+      "Duplicate and junk enquiries filtered out",
+      "Weekly report on spend, enquiries and bookings"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Offer landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Guest enquires",
+      "AI calls back",
+      "Table booked"
+     ]
+    },
+    {
+     "id": "restaurants-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel guests use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared memory of each guest.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares your menu, offers, timings and location pin",
+      "Captures name, number, date and number of guests",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Guest messages",
+      "Assistant answers",
+      "Details captured",
+      "Table booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Calls missed during the lunch and dinner rush",
+     "after": "Every call and enquiry answered at any hour"
+    },
+    {
+     "before": "Staff leave the floor to answer the phone",
+     "after": "Bookings and common questions handled automatically"
+    },
+    {
+     "before": "No-shows found out when the table sits empty",
+     "after": "Guests confirm or cancel before the day"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "restaurants-addon-1",
+     "name": "Reservation reminders",
+     "description": "Confirms, reminds and frees up cancelled tables in time."
+    },
+    {
+     "id": "restaurants-addon-2",
+     "name": "Post-visit feedback",
+     "description": "Asks about the visit and flags complaints to your manager."
+    },
+    {
+     "id": "restaurants-addon-3",
+     "name": "Guest win-back calls",
+     "description": "Invites past guests back for new menus and offers."
+    },
+    {
+     "id": "restaurants-addon-4",
+     "name": "Catering and event follow-up",
+     "description": "Follows up on catering and private-event quotes."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will guests know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does it work with our reservation system?",
+     "a": "Yes. We connect to your reservation system, calendar or CRM through integrations, APIs or webhooks, and confirm the method during discovery."
+    },
+    {
+     "q": "Which languages does it speak?",
+     "a": "We set the language, accent and voice for each project. English and Hindi are common, and we confirm other languages, such as Arabic, during discovery."
+    }
+   ],
+   "ctaHeading": "Stop losing guests to missed calls",
+   "ctaText": "Book a demo and hear the agent take a live reservation.",
+   "name": "Restaurants",
+   "image": "/assets/images/industries-restaurants.jpg",
+   "catalogueBlurb": "To know more about AI in Restaurants, click on learn more."
+  },
+  {
+   "slug": "travel-agencies",
+   "source": "https://www.eurodigi.ai/services/industry-specific/travel-agencies",
+   "pageTitle": "AI Automation Solutions for Travel Agencies UAE - Euro Digi",
+   "metaDescription": "Transform your travel business with AI automation in UAE. Explore AI automation solutions and intelligent AI solutions for travel agencies to automate bookings, streamline operations, enhance customer experiences, and improve business efficiency.",
+   "eyebrow": "AI for travel agencies",
+   "headline": "Every holiday enquiry called back in under a minute",
+   "description": "AI voice and chat agents that call, qualify, and book a call with your travel consultant around the clock, so your team only plans trips for travellers who are ready to book.",
+   "highlights": [
+    "Answers 24/7",
+    "Human handoff",
+    "Synced to your CRM"
+   ],
+   "problemEyebrow": "The problem",
+   "problemHeading": "Travellers book with the agency that replies first",
+   "problems": [
+    {
+     "icon": "clock",
+     "text": "Enquiries from ads and social media arrive late at night and at weekends, and your team replies the next day."
+    },
+    {
+     "icon": "phone-call",
+     "text": "Consultants build itineraries for people who were only checking prices."
+    },
+    {
+     "icon": "refresh-cw",
+     "text": "Quotes go out, and nobody follows up before the fares change."
+    }
+   ],
+   "solutionsEyebrow": "What we build for you",
+   "solutionsHeading": "Three solutions, set up, trained and managed by our team",
+   "solutions": [
+    {
+     "id": "travel-agencies-solution-1",
+     "number": "01",
+     "icon": "phone-call",
+     "name": "Outbound calling agent with follow-up",
+     "tagline": "Every enquiry called within a minute",
+     "description": "A voice agent that calls each new enquiry, has a natural two-way conversation about the trip, and books a call with your travel consultant.",
+     "features": [
+      "Calls new enquiries from ads, social media and your website within 60 seconds",
+      "Asks destination, dates, number of travellers and budget",
+      "Answers general questions on packages, inclusions and visa documents from your approved script",
+      "Books, reschedules and reminds for consultant calls",
+      "Retries unanswered calls and follows up on WhatsApp, SMS and email",
+      "Transfers ready travellers live to a consultant"
+     ],
+     "deliverables": [
+      "Custom script per package",
+      "Call recordings and transcripts",
+      "Lead score in your CRM"
+     ],
+     "flow": [
+      "Enquiry comes in",
+      "AI calls in 60 sec",
+      "Traveller qualified",
+      "Consultant call booked"
+     ]
+    },
+    {
+     "id": "travel-agencies-solution-2",
+     "number": "02",
+     "icon": "megaphone",
+     "name": "Lead generation package",
+     "tagline": "A steady flow of travellers, not just phone numbers",
+     "description": "We run the campaigns and pages that bring enquiries in, and pass each one straight to the AI agent for qualification.",
+     "features": [
+      "Meta and Google ad campaigns for each package or season",
+      "Landing page with package details and an enquiry form",
+      "Instant handoff of every lead to the calling agent",
+      "Duplicate and junk leads filtered out",
+      "Weekly report on spend, leads, qualified leads and calls booked"
+     ],
+     "deliverables": [
+      "Campaign setup and management",
+      "Package landing page",
+      "Weekly performance report"
+     ],
+     "flow": [
+      "Ad runs",
+      "Traveller enquires",
+      "AI qualifies",
+      "Qualified lead to consultant"
+     ]
+    },
+    {
+     "id": "travel-agencies-solution-3",
+     "number": "03",
+     "icon": "message-square",
+     "name": "Omnichannel assistant",
+     "tagline": "One assistant on every channel travellers use",
+     "description": "A chat assistant on Instagram, Facebook, WhatsApp and your website, plus a voice assistant on your website, all with one shared memory of each traveller.",
+     "features": [
+      "Replies instantly by chat on every channel",
+      "Shares itineraries, package brochures and visa document checklists",
+      "Captures name, number, destination, dates and budget",
+      "Lets website visitors switch from chat to voice in one tap",
+      "Keeps one conversation history across all channels"
+     ],
+     "deliverables": [
+      "Website chat and voice widget",
+      "WhatsApp and social setup",
+      "Unified inbox"
+     ],
+     "flow": [
+      "Traveller messages",
+      "Assistant answers",
+      "Details captured",
+      "Consultant call booked"
+     ]
+    }
+   ],
+   "beforeAfterEyebrow": "Before and after",
+   "beforeAfterHeading": "What changes for your team",
+   "beforeAfter": [
+    {
+     "before": "Enquiries answered the next working day",
+     "after": "Every enquiry called within a minute"
+    },
+    {
+     "before": "Consultants plan trips for people only checking prices",
+     "after": "Consultants speak only to qualified travellers"
+    },
+    {
+     "before": "Quote follow-up depends on who remembers",
+     "after": "Every quote followed up until the traveller decides"
+    }
+   ],
+   "addonsEyebrow": "Add-ons",
+   "addonsHeading": "Add when you are ready",
+   "addons": [
+    {
+     "id": "travel-agencies-addon-1",
+     "name": "Document and visa reminders",
+     "description": "Follows up until passports, photos and forms are in."
+    },
+    {
+     "id": "travel-agencies-addon-2",
+     "name": "Payment reminders",
+     "description": "Calls before balance payments fall due."
+    },
+    {
+     "id": "travel-agencies-addon-3",
+     "name": "Pre-trip reminders",
+     "description": "Confirms flight times, pickups and hotel details before departure."
+    },
+    {
+     "id": "travel-agencies-addon-4",
+     "name": "Old-lead reactivation",
+     "description": "Calls past enquiries when seasonal offers launch."
+    }
+   ],
+   "includedHeading": "Included in every build",
+   "included": [
+    "Script and conversation design",
+    "Voice and language selection",
+    "CRM, calendar and WhatsApp integration",
+    "Dashboard with recordings and transcripts",
+    "Weekly review and tuning",
+    "Dedicated support contact"
+   ],
+   "integrationsHeading": "Works with your tools",
+   "integrations": [
+    {
+     "icon": "sparkles",
+     "name": "Your CRM"
+    },
+    {
+     "icon": "calendar",
+     "name": "Calendar"
+    },
+    {
+     "icon": "message-circle",
+     "name": "WhatsApp"
+    },
+    {
+     "icon": "mail",
+     "name": "Email"
+    },
+    {
+     "icon": "phone",
+     "name": "Telephony"
+    },
+    {
+     "icon": "globe",
+     "name": "Website"
+    }
+   ],
+   "stepsEyebrow": "Getting started",
+   "stepsHeading": "Live in four steps",
+   "steps": [
+    {
+     "title": "Discover",
+     "text": "We map your enquiries, scripts and systems."
+    },
+    {
+     "title": "Build and train",
+     "text": "We write the conversation and train the agent on your business."
+    },
+    {
+     "title": "Connect",
+     "text": "We link your CRM, calendar, WhatsApp and phone line."
+    },
+    {
+     "title": "Launch and improve",
+     "text": "We go live, review calls every week and tune the script."
+    }
+   ],
+   "faqsHeading": "Common questions",
+   "faqs": [
+    {
+     "q": "Will travellers know they're talking to an AI?",
+     "a": "By default the agent introduces itself as your company's AI assistant at the start of the conversation. Anyone can ask for a person at any time."
+    },
+    {
+     "q": "Does it work with our CRM?",
+     "a": "Yes. We connect to your CRM, calendar and phone system through integrations, APIs or webhooks. If you don't have a CRM, we can set you up on ED-CRM."
+    },
+    {
+     "q": "Which languages does it speak?",
+     "a": "We set the language, accent and voice for each project. English and Hindi are common, and we confirm other languages, such as Arabic, during discovery."
+    }
+   ],
+   "ctaHeading": "Stop losing travellers to slow replies",
+   "ctaText": "Book a demo and hear the agent handle a live holiday enquiry.",
+   "name": "Travel Agencies",
+   "image": "/assets/images/industries-travel-agencies.jpg",
+   "catalogueBlurb": "To know more about AI in Travel Agencies, click on learn more."
+  }
+ ]
+}

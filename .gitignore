@@ -1,0 +1,6 @@
+# Local Claude Code preview settings
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc

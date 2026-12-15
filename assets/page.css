@@ -1,0 +1,13 @@
+/* Behaviour styles for the static build (the original drives these with React + Framer Motion). */
+[data-reveal] {
+  transition: opacity 0.5s ease, transform 0.5s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+.faq-answer {
+  transition: height 0.3s ease, opacity 0.3s ease;
+}
+.faq-chevron {
+  transition: transform 0.3s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal], .faq-answer, .faq-chevron { transition: none; }
+}
