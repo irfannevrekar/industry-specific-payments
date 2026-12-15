@@ -230,8 +230,7 @@
       '<span class="pay-ref">Order ' + ref + '</span>' +
       '<p>' + text + '</p>' + note +
       '<div class="pay-lines">' + linesHtml(s, q) + '</div><dl class="pay-totals">' + totalsHtml(s, q) + '</dl>' +
-      '<div class="pay-success-actions"><a class="pay-btn-secondary" href="/">Back to all industries</a>' +
-      '<a class="pay-btn-secondary" href="https://www.eurodigi.ai/contact">Contact our team</a></div></div>';
+      '<div class="pay-success-actions"><a class="pay-btn-secondary" href="/">Back to all industries</a></div></div>';
     $('#pay-checkout').hidden = true;
     box.hidden = false;
     // card details are never kept once the order is placed

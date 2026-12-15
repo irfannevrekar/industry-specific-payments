@@ -179,9 +179,7 @@ def page_body(ind, pricing):
 <section class="pay-hero">
   <div class="pay-container">
     <nav aria-label="Breadcrumb" class="pay-breadcrumb"><ol>
-      <li><a href="{ORIGIN}/">Home</a>{icon("chevron-right", "pay-icon-sm")}</li>
-      <li><a href="{ORIGIN}/services">Services</a>{icon("chevron-right", "pay-icon-sm")}</li>
-      <li><a href="/">Industry-Specific AI</a>{icon("chevron-right", "pay-icon-sm")}</li>
+      <li><a href="/">Industries</a>{icon("chevron-right", "pay-icon-sm")}</li>
       <li aria-current="page">{e(ind['name'])}</li>
     </ol><a class="pay-back" href="/">{icon("arrow-left", "pay-icon-sm")}All industries</a></nav>
     <div class="pay-hero-grid">
@@ -190,7 +188,6 @@ def page_body(ind, pricing):
         <h1>{e(ind['headline'])}</h1>
         <p class="pay-hero-text">{e(ind['description'])}</p>
         <ul class="pay-chips">{chip_list(ind['highlights'], 'pay-chip')}</ul>
-        <a class="pay-hero-link" href="{e(ind['source'])}" target="_blank" rel="noopener">Read the full {e(ind['name'])} page{icon("external-link", "pay-icon-sm")}</a>
       </div>
       <div class="pay-hero-media"><img src="{e(ind['image'])}" alt="{e(ind['name'])}"/><div class="pay-hero-problem">
         <p class="pay-mini-label">{e(ind['problemHeading'])}</p>
