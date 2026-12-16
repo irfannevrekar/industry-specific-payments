@@ -1,0 +1,283 @@
+{
+  "_readme": "Paste a Stripe Payment Link (https://buy.stripe.com/...) into each \"url\". Until a link is added, that card's Pay Now button shows \"Payment link coming soon\" and goes nowhere. After editing, run: python tools/build_payment_pages.py",
+  "real-estate": {
+    "_industry": "Real Estate",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Outbound calling agent with follow-up",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Lead generation package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "healthcare": {
+    "_industry": "Healthcare",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Appointment calling agent with reminders",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Patient enquiry package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "consultancy": {
+    "_industry": "Consultancy",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Outbound calling agent with follow-up",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Lead generation package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "saas-company": {
+    "_industry": "SaaS Company",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Outbound calling agent with follow-up",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Lead generation package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "insurance-company": {
+    "_industry": "Insurance Company",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Outbound calling agent with follow-up",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Lead generation package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "banking-system": {
+    "_industry": "Banking System",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Outbound calling agent with follow-up",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Lead generation package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "solar-companies": {
+    "_industry": "Solar Companies",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Outbound calling agent with follow-up",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Lead generation package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "digital-marketing": {
+    "_industry": "Digital Marketing",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Lead generation campaigns",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Outbound calling agent with follow-up",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "ecommerce": {
+    "_industry": "Ecommerce",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Cart and order calling agent",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Sales campaign package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "education": {
+    "_industry": "Education",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Outbound calling agent with follow-up",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Lead generation package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "law-firms": {
+    "_industry": "Law Firms",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Intake calling agent with follow-up",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Client enquiry package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "logistics": {
+    "_industry": "Logistics",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Outbound calling agent with follow-up",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Lead generation package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "restaurants": {
+    "_industry": "Restaurants",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Reservation calling agent with reminders",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Guest enquiry package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  },
+  "travel-agencies": {
+    "_industry": "Travel Agencies",
+    "solutions": [
+      {
+        "solution": "01",
+        "name": "Outbound calling agent with follow-up",
+        "url": ""
+      },
+      {
+        "solution": "02",
+        "name": "Lead generation package",
+        "url": ""
+      },
+      {
+        "solution": "03",
+        "name": "Omnichannel assistant",
+        "url": ""
+      }
+    ]
+  }
+}
