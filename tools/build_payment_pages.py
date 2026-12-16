@@ -114,10 +114,10 @@ def page_body(ind, pricing, links):
       <p class="pay-price-card-tagline">{e(s['tagline'])}</p>
       <p class="pay-price-amount"><span class="pay-price-cur">{e(cur)}</span>{p['monthly']:,.0f}<span class="pay-price-per">/month</span></p>
       <p class="pay-price-setup">+ {money(p['setup'], cur)} one-time setup</p>
-      <ul class="pay-feature-list">{feats}</ul>
+      {pay_button(url, s['name'])}
+      <ul class="pay-feature-list pay-price-features">{feats}</ul>
       <p class="pay-mini-label">You get</p>
       <ul class="pay-bullets">{deliv}</ul>
-      {pay_button(url, s['name'])}
     </article>''')
     return f'''
 <section class="pay-pricing" id="pricing" aria-labelledby="pricing-title">

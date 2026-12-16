@@ -188,11 +188,11 @@ def main(src):
         all_icons.update({k: v for k, v in icons(raw).items() if k not in all_icons})
         industries.append(extract(slug, raw))
     # catalogue name, blurb and image come from the catalogue page itself
-    for card in re.finditer(r'<img src="([^"]+)" alt="([^"]+)" class="w-full h-64[^"]*"[^>]*/><h3[^>]*>([^<]+)</h3><p[^>]*>([^<]+)</p><a[^>]*href="[^"]*(?:industry-specific|payment)/([a-z-]+)/?"', index):
-        ind = next(i for i in industries if i['slug'] == card.group(5))
-        ind['name'] = htmllib.unescape(card.group(3))
+    for card in re.finditer(r'<img src="([^"]+)" alt="([^"]+)" class="w-full h-64[^"]*"[^>]*/><h3[^>]*><a[^>]*href="[^"]*(?:industry-specific|payment)/([a-z-]+)/?"[^>]*>([^<]+)</a></h3><p[^>]*>([^<]+)</p>', index):
+        ind = next(i for i in industries if i['slug'] == card.group(3))
+        ind['name'] = htmllib.unescape(card.group(4))
         ind['image'] = card.group(1)
-        ind['catalogueBlurb'] = htmllib.unescape(card.group(4))
+        ind['catalogueBlurb'] = htmllib.unescape(card.group(5))
     missing = [i['slug'] for i in industries if 'name' not in i]
     assert not missing, missing
     os.makedirs(os.path.join(here, 'data'), exist_ok=True)
