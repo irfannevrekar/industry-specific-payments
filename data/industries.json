@@ -226,9 +226,7 @@
    ],
    "ctaHeading": "Stop losing buyers to slow callbacks",
    "ctaText": "Book a demo and hear the agent handle a live property enquiry.",
-   "name": "Real Estate",
-   "image": "/assets/images/real-estate.avif",
-   "catalogueBlurb": "To know about real estate click on learn more."
+   "name": "Real Estate"
   },
   {
    "slug": "healthcare",
@@ -455,9 +453,7 @@
    ],
    "ctaHeading": "Stop losing patients to missed calls",
    "ctaText": "Book a demo and hear the agent handle a live appointment enquiry.",
-   "name": "Healthcare",
-   "image": "/assets/images/healthcare.jpg",
-   "catalogueBlurb": "To know more about AI in Healthcare, click on learn more."
+   "name": "Healthcare"
   },
   {
    "slug": "consultancy",
@@ -684,9 +680,7 @@
    ],
    "ctaHeading": "Stop losing clients to slow replies",
    "ctaText": "Book a demo and hear the agent qualify a live enquiry.",
-   "name": "Consultancy",
-   "image": "/assets/images/consultancy.jpg",
-   "catalogueBlurb": "To know more about AI in Consultancy, click on learn more."
+   "name": "Consultancy"
   },
   {
    "slug": "saas-company",
@@ -913,9 +907,7 @@
    ],
    "ctaHeading": "Stop losing sign-ups to slow follow-up",
    "ctaText": "Book a demo and hear the agent qualify a live sign-up.",
-   "name": "SaaS Company",
-   "image": "/assets/images/saas-company.jpg",
-   "catalogueBlurb": "To know more about AI in SaaS Company, click on learn more."
+   "name": "SaaS Company"
   },
   {
    "slug": "insurance-company",
@@ -1142,9 +1134,7 @@
    ],
    "ctaHeading": "Stop losing customers to slow callbacks",
    "ctaText": "Book a demo and hear the agent handle a live quote request.",
-   "name": "Insurance Company",
-   "image": "/assets/images/insurance-company.jpg",
-   "catalogueBlurb": "To know more about AI in Insurance Company, click on learn more."
+   "name": "Insurance Company"
   },
   {
    "slug": "banking-system",
@@ -1371,9 +1361,7 @@
    ],
    "ctaHeading": "Stop losing applicants to slow callbacks",
    "ctaText": "Book a demo and hear the agent handle a live loan enquiry.",
-   "name": "Banking System",
-   "image": "/assets/images/banking-system.jpg",
-   "catalogueBlurb": "To know more about AI in Banking System, click on learn more."
+   "name": "Banking System"
   },
   {
    "slug": "solar-companies",
@@ -1600,9 +1588,7 @@
    ],
    "ctaHeading": "Stop losing solar customers to slow callbacks",
    "ctaText": "Book a demo and hear the agent handle a live solar enquiry.",
-   "name": "Solar Companies",
-   "image": "/assets/images/solar-companies.jpg",
-   "catalogueBlurb": "To know more about AI in Solar Companies, click on learn more."
+   "name": "Solar Companies"
   },
   {
    "slug": "digital-marketing",
@@ -1830,9 +1816,7 @@
    ],
    "ctaHeading": "Stop paying for leads nobody calls",
    "ctaText": "Book a demo and hear the agent follow up on a live ad lead.",
-   "name": "Digital Marketing",
-   "image": "/assets/images/industries-digital-marketing.jpg",
-   "catalogueBlurb": "To know more about AI in Digital Marketing, click on learn more."
+   "name": "Digital Marketing"
   },
   {
    "slug": "ecommerce",
@@ -2059,9 +2043,7 @@
    ],
    "ctaHeading": "Stop losing orders to abandoned carts",
    "ctaText": "Book a demo and hear the agent follow up on a live abandoned cart.",
-   "name": "Ecommerce",
-   "image": "/assets/images/industries-ecommerce.jpg",
-   "catalogueBlurb": "To know more about AI in Ecommerce, click on learn more."
+   "name": "Ecommerce"
   },
   {
    "slug": "education",
@@ -2288,9 +2270,7 @@
    ],
    "ctaHeading": "Stop losing applicants to slow callbacks",
    "ctaText": "Book a demo and hear the agent handle a live admission enquiry.",
-   "name": "Education",
-   "image": "/assets/images/industries-education.jpg",
-   "catalogueBlurb": "To know more about AI in Education, click on learn more."
+   "name": "Education"
   },
   {
    "slug": "law-firms",
@@ -2517,9 +2497,7 @@
    ],
    "ctaHeading": "Stop losing clients to unanswered calls",
    "ctaText": "Book a demo and hear the agent handle a live client enquiry.",
-   "name": "Law Firms",
-   "image": "/assets/images/industries-law-firms.jpg",
-   "catalogueBlurb": "To know more about AI in Law Firms, click on learn more."
+   "name": "Law Firms"
   },
   {
    "slug": "logistics",
@@ -2746,9 +2724,7 @@
    ],
    "ctaHeading": "Stop losing shipments to slow quotes",
    "ctaText": "Book a demo and hear the agent handle a live quote request.",
-   "name": "Logistics",
-   "image": "/assets/images/testimonials-logistics.png",
-   "catalogueBlurb": "To know more about AI in Logistics, click on learn more."
+   "name": "Logistics"
   },
   {
    "slug": "restaurants",
@@ -2975,9 +2951,7 @@
    ],
    "ctaHeading": "Stop losing guests to missed calls",
    "ctaText": "Book a demo and hear the agent take a live reservation.",
-   "name": "Restaurants",
-   "image": "/assets/images/industries-restaurants.jpg",
-   "catalogueBlurb": "To know more about AI in Restaurants, click on learn more."
+   "name": "Restaurants"
   },
   {
    "slug": "travel-agencies",
@@ -3204,9 +3178,7 @@
    ],
    "ctaHeading": "Stop losing travellers to slow replies",
    "ctaText": "Book a demo and hear the agent handle a live holiday enquiry.",
-   "name": "Travel Agencies",
-   "image": "/assets/images/industries-travel-agencies.jpg",
-   "catalogueBlurb": "To know more about AI in Travel Agencies, click on learn more."
+   "name": "Travel Agencies"
   }
  ]
 }

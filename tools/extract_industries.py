@@ -10,9 +10,22 @@ import re
 import sys
 from html.parser import HTMLParser
 
-SLUGS = ['real-estate', 'healthcare', 'consultancy', 'saas-company', 'insurance-company', 'banking-system',
-         'solar-companies', 'digital-marketing', 'ecommerce', 'education', 'law-firms', 'logistics',
-         'restaurants', 'travel-agencies']
+NAMES = {
+    'real-estate': 'Real Estate',
+    'healthcare': 'Healthcare',
+    'consultancy': 'Consultancy',
+    'saas-company': 'SaaS Company',
+    'insurance-company': 'Insurance Company',
+    'banking-system': 'Banking System',
+    'solar-companies': 'Solar Companies',
+    'digital-marketing': 'Digital Marketing',
+    'ecommerce': 'Ecommerce',
+    'education': 'Education',
+    'law-firms': 'Law Firms',
+    'logistics': 'Logistics',
+    'restaurants': 'Restaurants',
+    'travel-agencies': 'Travel Agencies',
+}
 # Icons the payment pages use that the source pages do not contain (Lucide, ISC licence).
 EXTRA_ICONS = {
     'external-link': '<path d="M15 3h6v6"></path><path d="M10 14 21 3"></path><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>',
@@ -181,20 +194,11 @@ def icons(raw):
 
 def main(src):
     here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    index = open(os.path.join(here, 'index.html'), encoding='utf-8').read()
-    industries, all_icons = [], {**EXTRA_ICONS, **icons(index)}
-    for slug in SLUGS:
+    industries, all_icons = [], dict(EXTRA_ICONS)
+    for slug, name in NAMES.items():
         raw = open(os.path.join(src, slug + '.html'), encoding='utf-8').read()
         all_icons.update({k: v for k, v in icons(raw).items() if k not in all_icons})
-        industries.append(extract(slug, raw))
-    # catalogue name, blurb and image come from the catalogue page itself
-    for card in re.finditer(r'<img src="([^"]+)" alt="([^"]+)" class="w-full h-64[^"]*"[^>]*/><h3[^>]*><a[^>]*href="[^"]*(?:industry-specific|payment)/([a-z-]+)/?"[^>]*>([^<]+)</a></h3><p[^>]*>([^<]+)</p>', index):
-        ind = next(i for i in industries if i['slug'] == card.group(3))
-        ind['name'] = htmllib.unescape(card.group(4))
-        ind['image'] = card.group(1)
-        ind['catalogueBlurb'] = htmllib.unescape(card.group(5))
-    missing = [i['slug'] for i in industries if 'name' not in i]
-    assert not missing, missing
+        industries.append({**extract(slug, raw), 'name': name})
     os.makedirs(os.path.join(here, 'data'), exist_ok=True)
     with open(os.path.join(here, 'data', 'industries.json'), 'w', encoding='utf-8', newline='\n') as f:
         json.dump({'source': 'https://www.eurodigi.ai/services/industry-specific', 'industries': industries}, f, ensure_ascii=False, indent=1)

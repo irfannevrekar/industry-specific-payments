@@ -4,9 +4,7 @@ Each page is the site header, three price cards (one per solution on the industr
 eurodigi.ai page) and the site footer. Card content comes from data/industries.json
 (extracted from the live industry pages by tools/extract_industries.py), prices from
 config/pricing.json and each card's Pay Now link from config/stripe-links.json.
-The header and footer are copied from index.html so every page matches the catalogue.
-
-It also points each catalogue card on index.html at its payment page.
+The header and footer come from templates/shell.html.
 
 Usage: python tools/build_payment_pages.py
 """
@@ -72,11 +70,10 @@ def stripe_links():
     return links
 
 
-def split_shell(index):
-    """(head, header, footer) of index.html around its <main> content."""
-    m = re.search(r'<main [^>]*>', index)
-    end = index.index('</main>')
-    return index[:index.index('</head>')], index[index.index('<body>'):m.end()], index[end:]
+def split_shell(shell):
+    """(head, header, footer) of templates/shell.html around the price cards."""
+    top, footer = shell.split('<!-- PRICE CARDS -->')
+    return top[:top.index('</head>')], top[top.index('<body>'):], footer
 
 
 def head_for(head, ind, url):
@@ -135,11 +132,9 @@ def page_body(ind, pricing, links):
 
 
 def main():
-    index_path = os.path.join(ROOT, 'index.html')
-    index = load('index.html')
     pricing = load('config/pricing.json')
     industries = load('data/industries.json')['industries']
-    head, header, footer = split_shell(index)
+    head, header, footer = split_shell(load('templates/shell.html'))
     links = stripe_links()
     for ind in industries:
         url = f'/payment/{ind["slug"]}/'
@@ -148,14 +143,7 @@ def main():
         doc = head_for(head, ind, ORIGIN + url) + '</head>' + header + page_body(ind, pricing, links.get(ind['slug'], [])) + footer
         with open(os.path.join(out, 'index.html'), 'w', encoding='utf-8', newline='\n') as f:
             f.write(doc)
-    # catalogue cards -> payment pages
-    new_index = re.sub(r'href="(?:/|https://www\.eurodigi\.ai/)services/industry-specific/([a-z-]+)"',
-                       r'href="/payment/\1/"', index)
-    if new_index != index:
-        with open(index_path, 'w', encoding='utf-8', newline='\n') as f:
-            f.write(new_index)
-    print(f'built {len(industries)} payment pages; catalogue links -> /payment/<slug>/: '
-          f'{len(re.findall(r"href=\"/payment/", new_index))}')
+    print(f'built {len(industries)} payment pages')
 
 
 if __name__ == '__main__':
