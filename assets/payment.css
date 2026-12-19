@@ -29,8 +29,8 @@
 .pay-pricing { padding: 4rem 0; background: #fff; }
 @media (min-width: 768px) { .pay-pricing { padding: 5rem 0; } }
 .pay-pricing-head { max-width: 48rem; margin: 0 auto 2.5rem; text-align: center; }
-.pay-pricing-head h2 { margin: 0 0 0.75rem; font-size: 1.875rem; line-height: 1.2; font-weight: 700; color: var(--primary-navy, #0f1f38); }
-@media (min-width: 768px) { .pay-pricing-head h2 { font-size: 2.25rem; } }
+.pay-pricing-head h1 { margin: 0 0 0.75rem; font-size: 2rem; line-height: 1.2; font-weight: 700; color: var(--primary-navy, #0f1f38); }
+@media (min-width: 768px) { .pay-pricing-head h1 { font-size: 2.75rem; } }
 .pay-pricing-head p:last-child { margin: 0; color: var(--pay-muted); font-size: 1rem; line-height: 1.6; }
 .pay-price-grid { display: grid; gap: 1.5rem; }
 @media (min-width: 900px) { .pay-price-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -45,7 +45,7 @@
 .pay-price-card:target { border-color: var(--pay-cyan-ink); box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.3); }
 .pay-price-card-top { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
 .pay-price-card-top .pay-eyebrow { margin: 0; }
-.pay-price-card h3 { margin: 0 0 0.375rem; font-size: 1.25rem; line-height: 1.35; font-weight: 700; color: var(--pay-ink); }
+.pay-price-card h2 { margin: 0 0 0.375rem; font-size: 1.25rem; line-height: 1.35; font-weight: 700; color: var(--pay-ink); }
 .pay-price-card-tagline { margin: 0 0 1.25rem; color: var(--pay-muted); font-size: 0.9375rem; line-height: 1.5; }
 .pay-price-amount { display: flex; align-items: baseline; gap: 0.375rem; margin: 0; font-size: 2.5rem; line-height: 1; font-weight: 800; color: var(--pay-ink); letter-spacing: -0.02em; }
 .pay-price-cur { font-size: 1rem; font-weight: 700; color: var(--pay-muted); letter-spacing: 0; }

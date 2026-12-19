@@ -16,6 +16,8 @@ import re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORIGIN = 'https://www.eurodigi.ai'
 KIND_BY_ICON = {'phone-call': 'calling-agent', 'megaphone': 'lead-generation', 'message-square': 'omnichannel'}
+# Names that need a plural to read well in "AI Solutions for ..."
+TITLE_NAMES = {'saas-company': 'SaaS Companies', 'insurance-company': 'Insurance Companies', 'banking-system': 'Banking Systems'}
 
 e = lambda s: html.escape(str(s), quote=True)
 
@@ -76,8 +78,12 @@ def split_shell(shell):
     return top[:top.index('</head>')], top[top.index('<body>'):], footer
 
 
+def page_title(ind):
+    return f"AI Solutions for {TITLE_NAMES.get(ind['slug'], ind['name'])}"
+
+
 def head_for(head, ind, url):
-    title = f"Buy {ind['name']} AI Solutions | EuroDigital"
+    title = f"{page_title(ind)} | EuroDigital"
     desc = f"Prices for EuroDigital's AI solutions for {ind['name'].lower()}: {', '.join(s['name'].lower() for s in ind['solutions'])}."
     head = re.sub(r'<title>.*?</title>', f'<title>{e(title)}</title>', head, flags=re.S)
     head = re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")[^"]*', lambda m: m.group(1) + e(desc), head)
@@ -107,7 +113,7 @@ def page_body(ind, pricing, links):
         cards.append(f'''
     <article class="pay-price-card" id="price-{n}">
       <div class="pay-price-card-top"><span class="pay-sol-icon">{icon(s['icon'])}</span><span class="pay-eyebrow">Solution {e(s['number'])}</span></div>
-      <h3>{e(s['name'])}</h3>
+      <h2>{e(s['name'])}</h2>
       <p class="pay-price-card-tagline">{e(s['tagline'])}</p>
       <p class="pay-price-amount"><span class="pay-price-cur">{e(cur)}</span>{p['monthly']:,.0f}<span class="pay-price-per">/month</span></p>
       <p class="pay-price-setup">+ {money(p['setup'], cur)} one-time setup</p>
@@ -120,9 +126,9 @@ def page_body(ind, pricing, links):
 <section class="pay-pricing" id="pricing" aria-labelledby="pricing-title">
   <div class="pay-container">
     <div class="pay-pricing-head">
-      <p class="pay-eyebrow">{e(ind['name'])} pricing</p>
-      <h2 id="pricing-title">{e(ind['solutionsHeading'])}</h2>
-      <p>Monthly prices in {e(cur)}, plus a one-time setup fee. Prices exclude {pricing['vatPercent']}% VAT.</p>
+      <p class="pay-eyebrow">Pricing</p>
+      <h1 id="pricing-title">{e(page_title(ind))}</h1>
+      <p>{e(ind['solutionsHeading'])}.<br/>Monthly prices in {e(cur)}, plus a one-time setup fee. Prices exclude {pricing['vatPercent']}% VAT.</p>
     </div>
     <div class="pay-price-grid">{''.join(cards)}
     </div>
